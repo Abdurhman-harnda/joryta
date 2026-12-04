@@ -16,6 +16,15 @@
 ## The Idea
 Ordering school supplies, party favors or a quick print should be as easy as tapping pictures. Joryta is an Arabic-first (RTL) store that uses everyday Saudi wording.
 
+## Screenshots
+![Home page](docs/home.png)
+
+| Categories and favor builder | Printing services |
+|---|---|
+| ![Categories](docs/categories.png) | ![Printing](docs/printing.png) |
+| **Products** | **Cart** |
+| ![Products](docs/products.png) | ![Cart](docs/cart.png) |
+
 ## What Joryta Offers
 | Service | Description |
 |---|---|
@@ -71,7 +80,7 @@ Open `http://localhost:3000`. The API is expected at `http://localhost:5192`.
 
 ## Roadmap
 - [x] Backend API
-- [ ] Arabic RTL storefront
+- [x] Arabic RTL storefront: home, products and cart
 - [ ] Favor builder "جهّز توزيعتك": pick packaging, gifts, card and quantity
 
 ---
@@ -84,4 +93,4 @@ Open `http://localhost:3000`. The API is expected at `http://localhost:5192`.
 </div>
 
 ## Author
-**Abdurhman** · IT, University of Tabuk · [GitHub](https://github.com/Abdurhman-harnda)
+**Abdurhman** · IT · [GitHub](https://github.com/Abdurhman-harnda)
