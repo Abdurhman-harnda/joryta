@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+/* dark mode = the same classes with a different palette (see the .dark block below) */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-brand-50: #fdf3fd;
+  --color-brand-100: #fae6fa;
+  --color-brand-200: #f4c8f2;
+  --color-brand-500: #cf27c8;
+  --color-brand-600: #b509af;
+  --color-brand-700: #92088d;
+}
+
+/* Thmanyah font: put the OTF files in /public/fonts. If missing, Tajawal is used. */
+@font-face { font-family: "Thmanyah Sans"; src: url("/fonts/thmanyah-sans-Light.otf") format("opentype"); font-weight: 300; font-display: swap; }
+@font-face { font-family: "Thmanyah Sans"; src: url("/fonts/thmanyah-sans-Regular.otf") format("opentype"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Thmanyah Sans"; src: url("/fonts/thmanyah-sans-Medium.otf") format("opentype"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "Thmanyah Sans"; src: url("/fonts/thmanyah-sans-Bold.otf") format("opentype"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Thmanyah Sans"; src: url("/fonts/thmanyah-sans-Black.otf") format("opentype"); font-weight: 900; font-display: swap; }
+
+:root { color-scheme: light; }
+
+/* ───────── dark theme: swaps the colour variables, so every bg-white / text-black / border-neutral-* adapts ───────── */
+.dark {
+  --color-white:#0f0b12;--color-black:#f6f3f9;
+  --color-neutral-50:#18121d;--color-neutral-100:#221b29;--color-neutral-200:#2f2637;--color-neutral-300:#42374d;--color-neutral-400:#8f859a;--color-neutral-500:#a8a0b2;--color-neutral-600:#beb7c7;--color-neutral-700:#d3cddb;--color-neutral-800:#e6e1ec;--color-neutral-900:#f3f0f6;--color-neutral-950:#faf8fc;
+  --color-brand-50:#2a1029;--color-brand-100:#3b1239;--color-brand-200:#5a1b57;--color-brand-500:#e04ad9;--color-brand-600:#c92cc2;--color-brand-700:#e070d9;
+  --color-red-50:#2b1214;--color-red-200:#5a2226;--color-red-500:#ef4444;--color-red-600:#f87171;--color-red-700:#fca5a5;
+  --color-green-50:#0f2418;--color-green-200:#1f4d33;--color-green-600:#22c55e;--color-green-700:#6ee7a0;
+  color-scheme: dark;
+}
+/* a subtree that must stay "light-palette" (dark lightbox, footer, announcement bar) */
+.theme-fixed, .dark .theme-fixed {
+  --color-white:#ffffff;--color-black:#000000;
+  --color-neutral-50:#fafafa;--color-neutral-100:#f5f5f5;--color-neutral-200:#e5e5e5;--color-neutral-300:#d4d4d4;--color-neutral-400:#a3a3a3;--color-neutral-500:#737373;--color-neutral-600:#525252;--color-neutral-700:#404040;--color-neutral-800:#262626;--color-neutral-900:#171717;--color-neutral-950:#0a0a0a;
+  --color-brand-50:#fdf3fd;--color-brand-100:#fae6fa;--color-brand-200:#f4c8f2;--color-brand-500:#cf27c8;--color-brand-600:#b509af;--color-brand-700:#92088d;
+  --color-red-50:#fef2f2;--color-red-200:#fecaca;--color-red-500:#ef4444;--color-red-600:#dc2626;--color-red-700:#b91c1c;
+  --color-green-50:#f0fdf4;--color-green-200:#bbf7d0;--color-green-600:#16a34a;--color-green-700:#15803d;
+  color-scheme: light;
+}
+/* printing is always light */
+@media print {
+  html.dark {
+    --color-white:#ffffff;--color-black:#000000;
+    --color-neutral-50:#fafafa;--color-neutral-100:#f5f5f5;--color-neutral-200:#e5e5e5;--color-neutral-300:#d4d4d4;--color-neutral-400:#a3a3a3;--color-neutral-500:#737373;--color-neutral-600:#525252;--color-neutral-700:#404040;--color-neutral-800:#262626;--color-neutral-900:#171717;--color-neutral-950:#0a0a0a;
+    --color-brand-50:#fdf3fd;--color-brand-100:#fae6fa;--color-brand-200:#f4c8f2;--color-brand-500:#cf27c8;--color-brand-600:#b509af;--color-brand-700:#92088d;
+    --color-red-50:#fef2f2;--color-red-200:#fecaca;--color-red-500:#ef4444;--color-red-600:#dc2626;--color-red-700:#b91c1c;
+    --color-green-50:#f0fdf4;--color-green-200:#bbf7d0;--color-green-600:#16a34a;--color-green-700:#15803d;
+  }
+}
+/* white text on brand-coloured buttons stays white in dark mode */
+.dark .bg-brand-500.text-white, .dark .bg-brand-600.text-white, .dark .bg-brand-700.text-white { color: #fff; }
+/* "forward" arrows point left in Arabic and right in English */
+html[dir="ltr"] .icon-arrow { scale: -1 1; }
+.dark img:not(.keep-bright) { filter: brightness(.92); }
+.dark .skeleton { background: linear-gradient(100deg, var(--color-neutral-100) 30%, var(--color-neutral-200) 50%, var(--color-neutral-100) 70%); background-size: 200% 100%; }
+
+html { scroll-behavior: smooth; }
+body {
+  background: var(--color-white); color: var(--color-neutral-950); -webkit-font-smoothing: antialiased;
+  font-family: "Thmanyah Sans", var(--font-tajawal), system-ui, sans-serif;
+}
+/* English UI: Inter for Latin letters, the Arabic fonts still cover Arabic text */
+html[lang="en"] body { font-family: var(--font-inter), "Thmanyah Sans", var(--font-tajawal), system-ui, sans-serif; }
+::selection { background: #b509af; color: #fff; }
+
+/* shimmer skeleton */
+.skeleton { background: linear-gradient(100deg, #f3f3f3 30%, #fbf0fb 50%, #f3f3f3 70%); background-size: 200% 100%; animation: shimmer 1.4s ease-in-out infinite; }
+@keyframes shimmer { from { background-position: 200% 0; } to { background-position: -200% 0; } }
+
+/* splash: skipped after first view in a session; also self-hides if JS never loads */
+html.no-splash #splash { display: none !important; }
+@keyframes splash-failsafe { to { opacity: 0; visibility: hidden; } }
+#splash { animation: splash-failsafe .4s 6s forwards; }
+
+/* gradient border that rotates on hover (search pill) */
+@property --ang { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
+.spin-border { background: linear-gradient(var(--color-white),var(--color-white)) padding-box, conic-gradient(from var(--ang), var(--color-neutral-200), var(--color-brand-600), var(--color-neutral-200) 60%) border-box; border: 1.5px solid transparent; }
+.spin-border:hover, .spin-border:focus-visible { animation: ang 2.5s linear infinite; }
+@keyframes ang { to { --ang: 360deg; } }
+
+@keyframes marquee { to { transform: translateX(-50%); } }
+.marquee-track { animation: marquee 45s linear infinite; }
+.marquee:hover .marquee-track { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* printing: show only the invoice */
+@media print {
+  body * { visibility: hidden !important; }
+  .invoice, .invoice * { visibility: visible !important; }
+  .invoice { position: absolute; inset: 0; border: 0 !important; border-radius: 0 !important; }
+  .no-print { display: none !important; }
+}
+
+/* keyboard focus: visible, on-brand */
+:focus-visible { outline: 3px solid #b509af; outline-offset: 2px; border-radius: 6px; }
+input:focus-visible, textarea:focus-visible, select:focus-visible { outline: none; }
+html { -webkit-tap-highlight-color: transparent; }

@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Joryta.Api/Joryta.Api.csproj" />
+    <Project Path="src/Joryta.Application/Joryta.Application.csproj" />
+    <Project Path="src/Joryta.Domain/Joryta.Domain.csproj" />
+    <Project Path="src/Joryta.Infrastructure/Joryta.Infrastructure.csproj" />
+  </Folder>
+</Solution>
