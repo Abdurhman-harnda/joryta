@@ -24,13 +24,17 @@ Ordering school materials, custom favors, or print jobs should feel effortless a
 
 ## Screenshots
 
-| Storefront Home | Categories & Favor Builder |
-| :---: | :---: |
-| ![Home page](docs/home.png) | ![Categories and favor builder](docs/categories.png) |
+| Storefront Home |
+| :---: |
+| ![Home page](docs/home.png) |
 
-| Printing Services | Catalog & Cart |
+| Categories & Favor Builder | Printing Services |
 | :---: | :---: |
-| ![Printing services](docs/printing.png) | ![Products and cart](docs/cart.png) |
+| ![Categories and favor builder](docs/categories.png) | ![Printing services](docs/printing.png) |
+
+| Product Catalog | Shopping Cart |
+| :---: | :---: |
+| ![Products](docs/products.png) | ![Cart](docs/cart.png) |
 
 ## What Joryta Offers
 
@@ -136,4 +140,4 @@ Open `http://localhost:3000` in your browser and verify that API requests target
 
 ## Author
 
-**Abdurahman** — Information Technology · [GitHub](https://github.com/Abdurhman-harnda)
+**Abdurahman Alharnadah** — Information Technology · [GitHub](https://github.com/Abdurhman-harnda)
