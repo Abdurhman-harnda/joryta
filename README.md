@@ -136,4 +136,4 @@ Open `http://localhost:3000` in your browser and verify that API requests target
 
 ## Author
 
-**Abdurahman Alharnadah** — Information Technology · [GitHub](https://github.com/Abdurhman-harnda)
+**Abdurahman** — Information Technology · [GitHub](https://github.com/Abdurhman-harnda)
