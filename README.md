@@ -4,25 +4,31 @@
 
 **Visual-first stationery, custom event favors (`توزيعات`), educational brochures (`مطويات`), and rapid printing in Tabuk**
 
-![.NET](https://img.shields.io/badge/.NET-10-512BD4?logo=dotnet&logoColor=white)
-![EF Core](https://img.shields.io/badge/EF_Core-MySQL-512BD4?logo=dotnet&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-App_Router-000000?logo=nextdotjs)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-8.x-4479A1?logo=mysql&logoColor=white)
-![Status](https://img.shields.io/badge/status-in%20development-b509af)
+![.NET](https://img.shields.io/badge/.NET-10-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![EF Core](https://img.shields.io/badge/EF_Core-MySQL-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-App_Router-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-8.x-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Status](https://img.shields.io/badge/Status-In%20Development-b509af?style=for-the-badge)
 
-[Overview](#the-idea) · [Features](#what-joryta-offers) · [Architecture](#architecture) · [Getting Started](#getting-started) · [Roadmap](#roadmap) · [نبذة](#نبذة)
+<br />
+
+[Overview](#overview) • [Screenshots](#screenshots) • [Features](#what-joryta-offers) • [Architecture](#architecture) • [Getting Started](#getting-started) • [Roadmap](#roadmap) • [نبذة](#نبذة)
 
 </div>
 
 ---
 
-## The Idea
+## Overview
 
-Ordering school materials, custom favors, or print jobs should feel effortless and visual. **Joryta** is an Arabic-first (`RTL`) commerce and print platform tailored to local workflows in **Tabuk**, using clear photography and natural Saudi phrasing so customers can browse, customize, and order without friction.
+Ordering school materials, custom favors, or print jobs should feel effortless and visual. **Joryta** is an Arabic-first (`RTL`) commerce and print platform tailored to local workflows in **Tabuk**, pairing clear photography with natural Saudi phrasing so customers can browse, customize, and order without friction.
+
+---
 
 ## Screenshots
+
+<div align="center">
 
 | Storefront Home |
 | :---: |
@@ -36,14 +42,20 @@ Ordering school materials, custom favors, or print jobs should feel effortless a
 | :---: | :---: |
 | ![Products](docs/products.png) | ![Cart](docs/cart.png) |
 
+</div>
+
+---
+
 ## What Joryta Offers
 
 | Offering | Details |
 | :--- | :--- |
 | **Educational Brochures (`مطويات`)** | Ready-to-order layouts organized by school subject and grade level |
 | **Custom Favors (`توزيعات`)** | Curated bundles for schools, families, celebrations, and occasions |
-| **24-Hour Printing** | A4 standard paper or cardstock, plus `10x15` photo prints |
+| **24-Hour Printing** | `A4` standard paper or cardstock, plus `10x15` photo prints |
 | **Same-Day Delivery** | Local fulfillment across Tabuk |
+
+---
 
 ## Architecture
 
@@ -60,10 +72,13 @@ flowchart LR
 ```
 
 ### Layer Responsibilities
-- **Api (`src/Joryta.Api`):** HTTP endpoints, request/response contracts, authentication, and middleware.
-- **Application:** Use cases, DTOs, validation, and service orchestration.
-- **Domain:** Core entities, business rules, and domain invariants (independent of external frameworks).
-- **Infrastructure:** Entity Framework Core repositories, MySQL persistence, and file storage adapters.
+
+- **`Api` (`src/Joryta.Api`)** — HTTP endpoints, request/response contracts, authentication, and middleware.
+- **`Application`** — Use cases, DTOs, validation, and service orchestration.
+- **`Domain`** — Core entities, business rules, and domain invariants (independent of external frameworks).
+- **`Infrastructure`** — Entity Framework Core repositories, MySQL persistence, and file storage adapters.
+
+---
 
 ## Tech Stack
 
@@ -72,6 +87,8 @@ flowchart LR
 | **Backend** | .NET 10 Web API, Layered Architecture (`Api`, `Application`, `Domain`, `Infrastructure`) |
 | **Database & ORM** | MySQL, Entity Framework Core |
 | **Frontend** | Next.js (App Router), TypeScript, Tailwind CSS, Axios, React Query |
+
+---
 
 ## Project Structure
 
@@ -86,9 +103,12 @@ joryta/
 └── docs/
 ```
 
+---
+
 ## Getting Started
 
 ### Prerequisites
+
 - **.NET 10 SDK**
 - **Node.js** (LTS recommended) and **npm**
 - **MySQL** server running locally or in a container
@@ -107,7 +127,7 @@ joryta/
    ```bash
    dotnet run --project src/Joryta.Api
    ```
-   The API listens on `http://localhost:5192` by default.
+   > The API listens on `http://localhost:5192` by default.
 
 ### 2. Frontend Setup
 
@@ -118,7 +138,9 @@ npm install
 npm run dev
 ```
 
-Open `http://localhost:3000` in your browser and verify that API requests target `http://localhost:5192`.
+> Open `http://localhost:3000` in your browser and verify that API requests target `http://localhost:5192`.
+
+---
 
 ## Roadmap
 
@@ -138,6 +160,12 @@ Open `http://localhost:3000` in your browser and verify that API requests target
 
 </div>
 
-## Author
+---
+
+<div align="center">
+
+### Author
 
 **Abdurahman Alharnadah** — Information Technology · [GitHub](https://github.com/Abdurhman-harnda)
+
+</div>
